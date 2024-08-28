@@ -27,6 +27,7 @@ Welcome to the **Cheat Sheets** wiki! Here you'll find quick references and prac
 - [Scripting Basics](powershell-scripting-basics)
 - [Advanced Functions](powershell-advanced-functions)
 - [Windows Management](powershell-windows-management)
+- [Network Commands](powershell-windows-management)
 
 ## Bash
 
